@@ -1,0 +1,6 @@
+a, b = 24, 36
+
+while b:
+    a, b = b, a % b
+
+print("GCD:", a)

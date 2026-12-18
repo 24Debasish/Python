@@ -1,0 +1,9 @@
+arr = [10, 45, 23, 89, 12]
+
+unique = list(set(arr))
+unique.sort()
+
+if len(unique) >= 2:
+    print("Second Largest:", unique[-2])
+else:
+    print("No second largest element")
